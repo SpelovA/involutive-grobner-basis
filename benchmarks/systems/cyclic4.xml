@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<polynomial_system name="Cyclic-4" field="rational" variables="x1,x2,x3,x4">
+    <polynomial>x1 + x2 + x3 + x4</polynomial>
+    <polynomial>x1*x2 + x2*x3 + x3*x4 + x4*x1</polynomial>
+    <polynomial>x1*x2*x3 + x2*x3*x4 + x3*x4*x1 + x4*x1*x2</polynomial>
+    <polynomial>x1*x2*x3*x4 - 1</polynomial>
+</polynomial_system>

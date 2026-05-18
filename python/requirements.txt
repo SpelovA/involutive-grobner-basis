@@ -1,0 +1,9 @@
+﻿# Зависимости Python-прототипа
+# Установка: pip install -r requirements.txt
+
+pybind11>=2.11.0
+PyQt5>=5.15.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+pytest>=7.0.0
+lxml>=4.9.0

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<polynomial_system name="Katsura-5" field="rational" variables="u0,u1,u2,u3,u4,u5">
+    <polynomial>u0^2 + 2*u1^2 + 2*u2^2 + 2*u3^2 + 2*u4^2 + 2*u5^2 - u0</polynomial>
+    <polynomial>2*u0*u1 + 2*u1*u2 + 2*u2*u3 + 2*u3*u4 + 2*u4*u5 - u1</polynomial>
+    <polynomial>2*u0*u2 + u1^2 + 2*u1*u3 + 2*u2*u4 + 2*u3*u5 - u2</polynomial>
+    <polynomial>2*u0*u3 + 2*u1*u2 + 2*u1*u4 + 2*u2*u5 - u3</polynomial>
+    <polynomial>2*u0*u4 + 2*u1*u3 + u2^2 + 2*u1*u5 - u4</polynomial>
+</polynomial_system>

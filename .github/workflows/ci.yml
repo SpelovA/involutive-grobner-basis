@@ -1,0 +1,26 @@
+﻿name: CI
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+    - name: Install dependencies
+      run: pip install lxml
+    - name: Test Cyclic-4 Janet
+      run: python python/run.py --input benchmarks/systems/cyclic4.xml --division janet --order degrevlex
+    - name: Test Cyclic-5 Thomas
+      run: python python/run.py --input benchmarks/systems/cyclic5.xml --division thomas --order lex --field prime --prime 101
+    - name: Test Eco-6
+      run: python python/run.py --input benchmarks/systems/eco6.xml --division janet --order degrevlex
+    - name: Test Katsura-5
+      run: python python/run.py --input benchmarks/systems/katsura5.xml --division thomas --order lex
+    - name: Run test suite
+      run: python tests/test_algorithm.py
