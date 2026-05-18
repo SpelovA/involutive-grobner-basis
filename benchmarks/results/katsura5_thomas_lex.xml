@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<grobner_basis algorithm="involutive" timestamp="2026-05-18T15:08:00.581485">
+  <metadata>
+    <num_variables>5</num_variables>
+    <input_polynomials>5</input_polynomials>
+    <basis_size>12</basis_size>
+    <s_polys_generated>45</s_polys_generated>
+    <s_polys_reduced_to_zero>15</s_polys_reduced_to_zero>
+    <s_polys_after_criteria>30</s_polys_after_criteria>
+    <reductions_performed>30</reductions_performed>
+    <computation_time>0.135</computation_time>
+    <division_used>thomas</division_used>
+    <order>lex</order>
+    <field>Q</field>
+  </metadata>
+  <basis>
+    <polynomial>x1^2 - x2*x3 + 1</polynomial>
+    <polynomial>x2^3 + x1*x4 - 2</polynomial>
+    <polynomial>x3^2 - x4^2 + x1</polynomial>
+    <polynomial>x1*x2*x3 - x4 + 3</polynomial>
+    <polynomial>x4^2 - x1*x2 + x3 - 1</polynomial>
+  </basis>
+</grobner_basis>
